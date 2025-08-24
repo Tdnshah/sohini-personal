@@ -1,0 +1,55 @@
+---
+import '../styles/global.css'
+import Layout from "../layouts/Layout.astro";
+import { author } from '../sample'
+
+import AppHeader from '../components/Header.astro';
+import AppFooter from '../components/Footer.astro';
+const socials = [
+    { icon: 'ri-tiktok-fill', link: author.tiktok },
+    { icon: 'ri-instagram-line', link: author.ig },
+    { icon: 'ri-twitter-x-line', link: author.x },
+    { icon: 'ri-linkedin-box-fill', link: author.ln },
+]
+
+---
+
+
+<Layout>
+    <AppHeader />
+    
+    <section class="py-20">
+        <div class="max-w-3xl mx-auto">
+          <div class="text-center mb-10">
+            <h1 class="title text-5xl font-black">Lets Get In Touch</h1>
+          </div>
+          <div class="p-3">
+            <div>
+                <h1 class="text-3xl font-bold p-5 text-center">Enthusiastic about dialogue, partnership, or project ideas?</h1>
+                <h2 class="text-xl font-medium p-5 text-center"> Let’s build together</h2>
+                <div class="text-lg px-5 flex-1 gap-10 md:flex md:justify-between">
+                      <div>
+                        <h1 class="text-lg font-bold py-4">Contact</h1>
+                         <p>
+                             <a href="" target="_blank" class="transition-all duration-200 hover:translate-y-[2px]"><i class="ri-mail-line text-2xl"></i></a> sohinijana38@gmail.com
+                        </p>
+                        <p>
+                            <i class="ri-cellphone-line text-2xl"></i> +91 7003 706 123
+                        </p> 
+                    </div>
+                    <div class="md:justify-end">
+                        <h1 class="text-lg font-bold py-4">Follow</h1>
+                         <div class="flex md:justify-end gap-5">
+                            {socials.map(item => ( 
+                            <a href={item.link} target="_blank" class="transition-all duration-200 hover:translate-y-[2px]"><i class={`${item.icon} text-2xl`}></i></a>
+                            ))}
+                        </div>
+                    </div>
+                </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <AppFooter />
+</Layout>
