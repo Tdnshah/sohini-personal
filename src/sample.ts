@@ -11,7 +11,7 @@ const author = {
 
 
 const buy = {
-    title: `Buy Now`,
+    title: `Get A Free Copy`,
     link: `https://naamakpublications.com/product/dialogue-for-womens-agency/`
 }
 

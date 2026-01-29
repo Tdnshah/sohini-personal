@@ -6,5 +6,8 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig({
  vite: {
    plugins: [tailwindcss()],
- }
+ },
+ server: {
+    allowedHosts: ['a1f10b961d8b.ngrok-free.app'], // Add your ngrok host here
+  },
 });
